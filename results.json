@@ -1,0 +1,18 @@
+{
+  "baseline_tfidf_logreg": {
+    "threshold": 0.48,
+    "macro_f1": 0.7599,
+    "f1_contradiction": 0.7104,
+    "precision_contradiction": 0.6332,
+    "recall_contradiction": 0.809,
+    "roc_auc": 0.8455
+  },
+  "bert": {
+    "threshold": 0.81,
+    "macro_f1": 0.8641,
+    "f1_contradiction": 0.8211,
+    "precision_contradiction": 0.838,
+    "recall_contradiction": 0.8048,
+    "roc_auc": 0.9451
+  }
+}
